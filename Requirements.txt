@@ -1,0 +1,8 @@
+numpy
+Pillow
+opencv-python
+deepface
+tensorflow
+
+#In terminal
+pip install -r requirements.txt
